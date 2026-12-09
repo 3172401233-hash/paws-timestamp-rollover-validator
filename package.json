@@ -1,0 +1,29 @@
+{
+  "name": "paws-timestamp-rollover-validator",
+  "version": "3.0.0",
+  "description": "Deterministic offline TCP PAWS / timestamp-rollover state model with incarnation epochs, NAT offset recovery, bounded memory and long-replay acceptance gates",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node demo.js",
+    "acceptance": "node --expose-gc src/cli.js acceptance --scale full",
+    "acceptance:test": "node --expose-gc src/cli.js acceptance --scale test",
+    "replay": "node src/cli.js acceptance --scale full --json"
+  },
+  "keywords": [
+    "tcp",
+    "paws",
+    "timestamp",
+    "rollover",
+    "rfc-7323",
+    "nat",
+    "reconnect",
+    "node-test",
+    "deterministic"
+  ],
+  "license": "MIT"
+}
